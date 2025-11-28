@@ -1,13 +1,7 @@
-import React from "react";
-import { Container, Row, Col } from "react-bootstrap";
-import ProjectCard from "./ProjectCards";
-import Particle from "../Particle";
-import leaf from "../../Assets/Projects/leaf.png";
-import emotion from "../../Assets/Projects/emotion.png";
-import editor from "../../Assets/Projects/codeEditor.png";
+import { Col, Container, Row } from "react-bootstrap";
 import chatify from "../../Assets/Projects/chatify.png";
-import suicide from "../../Assets/Projects/suicide.png";
-import bitsOfCode from "../../Assets/Projects/blog.png";
+import Particle from "../Particle";
+import ProjectCard from "./ProjectCards";
 
 function Projects() {
   return (
@@ -21,7 +15,49 @@ function Projects() {
           Here are a few projects I've worked on recently.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+         
+         
+       
+         <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={chatify}
+              isBlog={false}
+              title="Loan On Card"
+              description="Loan On Card is Financial module with in a Banking application which helps a customer to avial loans instantly based on their CIBIL limit."
+              ghLink=""
+            // demoLink="https://chatify-49.web.app/"
+            />
+          </Col>
+
           <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={chatify}
+              isBlog={false}
+              title="Employee Management System"
+              description="Built a web application to manage employee records efficiently."
+              ghLink=""
+            // demoLink="https://chatify-49.web.app/"
+            />
+          </Col>
+
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={chatify}
+              isBlog={false}
+              title="Student Attendance tracker"
+              description=" Built a web application to mark student attendance by scanning QR codes using the ZXing API in Java and Automated email delivery of QR codes during registration and sent late attendance alerts to the parents using
+                            JavaMail API ."
+              ghLink=""
+            // demoLink="https://chatify-49.web.app/"
+            />
+          </Col>
+
+
+
+
+
+       
+          {/* <Col md={4} className="project-card">
             <ProjectCard
               imgPath={chatify}
               isBlog={false}
@@ -86,7 +122,12 @@ function Projects() {
               ghLink="https://github.com/soumyajit4419/Face_And_Emotion_Detection"
               // demoLink="https://blogs.soumya-jit.tech/"      <--------Please include a demo link here 
             />
-          </Col>
+          </Col> */}
+
+
+
+
+
         </Row>
       </Container>
     </Container>
